@@ -1,12 +1,58 @@
+🚀 Edu-Consult — Modern Education Consultation Website (Next.js 14)
 
-Checkout the Figma Design : https://www.figma.com/design/ssKj1GnkDjkn4bN7HahCUR/Edu-consult-Page?t=5m7gihxCJsFnpuLP-0
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+A modern, responsive, and beautifully designed Education Consultation Website, built using Next.js 14 App Router, TypeScript, and Tailwind CSS.
+This project is designed following a professional UI from Figma and follows industry-level coding standards, folder structure, and component reusability.
 
-## Getting Started
+🎨 Figma Design
 
-First, run the development server:
+The UI is built based on the following Figma design:
 
-```bash
+🔗 Figma Link:
+https://www.figma.com/design/ssKj1GnkDjkn4bN7HahCUR/Edu-consult-Page?t=5m7gihxCJsFnpuLP-0
+
+🛠️ Tech Stack
+Technology	Description
+Next.js 14 (App Router)	Server components, layouts, routing
+TypeScript	Type-safe development
+Tailwind CSS	Modern utility-first styling
+next/font – Geist	Optimized, performance-friendly typography
+ESLint + Prettier	Clean and consistent code formatting
+📁 Project Structure
+src/
+│
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+│
+├── components/
+│   ├── layout/
+│   │   └── Header.tsx
+│   ├── ui/
+│   └── sections/
+│
+├── shared/
+│   └── wrapper.tsx
+│
+└── public/
+    └── logo.png
+
+This structure ensures scalability, easier maintenance, and component reusability.
+
+🚀 Getting Started
+
+Install dependencies:
+
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
+
+Start the development server:
+
 npm run dev
 # or
 yarn dev
@@ -14,25 +60,70 @@ yarn dev
 pnpm dev
 # or
 bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
+ in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The project will automatically reload on save.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+✨ Development Features
+🔹 1. Automatic Font Optimization
 
-## Learn More
+The project uses next/font with Geist — optimized by Vercel for fast load times and excellent typography.
 
-To learn more about Next.js, take a look at the following resources:
+🔹 2. Fully Modular Components
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Each section of the Figma design is broken into reusable components under:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+src/components/
+🔹 3. Responsive Design
 
-## Deploy on Vercel
+Every layout is built mobile-first, following modern UX standards.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🔹 4. SEO-Ready Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 14 gives:
+
+Built-in metadata API
+
+Image optimization
+
+Automatic static + dynamic rendering
+
+📦 Build for Production
+
+Create a production build:
+
+npm run build
+
+Preview it:
+
+npm start
+☁️ Deploy on Vercel (Recommended)
+
+You can deploy the project instantly using Vercel:
+
+➡ https://vercel.com/new
+
+Vercel provides:
+
+Zero-config deployment
+
+Optimized Next.js performance
+
+Fast global CDN
+
+🤝 Contributing
+
+Feel free to fork this repository, create a new branch, and submit a PR.
+All contributions that improve the UI, performance, or code quality are welcome.
+
+ 
+
+📧 Contact
+
+If you want help with this project or need mentorship:
+
+Author:Md Kamrul Hasan
+GitHub: kamrul06
+Email: kamrulhssn6@gmail.com
